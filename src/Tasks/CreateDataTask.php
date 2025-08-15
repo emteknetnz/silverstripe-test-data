@@ -96,7 +96,7 @@ class CreateDataTask extends BuildTask
                 $pageA02->Title = "Page A 02 $i $j";
                 $pageA02->ParentID = $pageA01->ID;
                 $pageA02->write();
-                for ($k = 0; $k < self::PAGES_03_02; $k++) {
+                for ($k = 0; $k < self::PAGES_03_03; $k++) {
                     $pageA03 = PageA::create();
                     $pageA03->Title = "Page A 03 $i $j";
                     $pageA03->ParentID = $pageA02->ID;
